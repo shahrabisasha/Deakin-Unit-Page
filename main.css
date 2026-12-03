@@ -13,6 +13,10 @@ p {
   font-size: 14px;
   font-family: Arial
 }
+div {
+    background-color: blue;
+    text-align: right;
+}
 table {
   border-collapse: collapse;
   margin-top: 10px;
