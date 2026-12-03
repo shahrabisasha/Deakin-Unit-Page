@@ -1,5 +1,3 @@
-
-
 h1 {
   font-size: 40px;
   font-family: Arial
@@ -19,4 +17,19 @@ div {
     background-color: blue;
     text-align: right;
 }
-
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-family: Arial
+}
+td:first-child {
+  font-weight: bold;
+  width: 30%;
+}
+tr:nth-child(odd) {background-color: #f2f2f2;}
+tr:hover {background-color: #e6f2f2;}
